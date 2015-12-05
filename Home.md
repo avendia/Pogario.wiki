@@ -17,5 +17,3 @@ Orange #FF6600
 Pink #FF00FF
 Purple #9D00FF
 Red #FD1C03
-
-![](file:///C:/Users/Werner/Documents/color.html)
