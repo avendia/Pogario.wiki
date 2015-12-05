@@ -8,12 +8,12 @@
 * Red #D2090C
 
 
-Color palette - Neon
-Blue #099FFF!
-Cyan #00FFFF
-Green #33FF00
-Yellow #FFFF00
-Orange #FF6600
-Pink #FF00FF
-Purple #9D00FF
-Red #FD1C03
+* Color palette - Neon
+* Blue #099FFF!
+* Cyan #00FFFF
+* Green #33FF00
+* Yellow #FFFF00
+* Orange #FF6600
+* Pink #FF00FF
+* Purple #9D00FF
+* Red #FD1C03
